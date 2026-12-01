@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" rx="220" fill="#0f172a"/>
+  <!-- Left Glass Tube -->
+  <rect x="250" y="210" width="210" height="610" rx="80" fill="#1e293b" stroke="#64748b" stroke-width="24"/>
+  <rect x="278" y="290" width="154" height="112" rx="22" fill="#fbbf24"/>
+  <rect x="278" y="416" width="154" height="112" rx="22" fill="#22d3ee"/>
+  <rect x="278" y="542" width="154" height="112" rx="22" fill="#f43f5e"/>
+  <rect x="278" y="668" width="154" height="124" rx="46" fill="#34d399"/>
+  <!-- Right Glass Tube -->
+  <rect x="564" y="210" width="210" height="610" rx="80" fill="#1e293b" stroke="#64748b" stroke-width="24"/>
+  <rect x="592" y="290" width="154" height="112" rx="22" fill="#34d399"/>
+  <rect x="592" y="416" width="154" height="112" rx="22" fill="#f43f5e"/>
+  <rect x="592" y="542" width="154" height="112" rx="22" fill="#22d3ee"/>
+  <rect x="592" y="668" width="154" height="124" rx="46" fill="#fbbf24"/>
+</svg>

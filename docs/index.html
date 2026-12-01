@@ -3,483 +3,260 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Toro Development — Games, Interactive &amp; Digital Software</title>
-    <meta
-      name="description"
-      content="Toro Development builds tactile mobile games (Toro Play), indie PC titles (Toro Interactive), and practical web & mobile software (Toro Digital)."
-    />
-    <link rel="icon" type="image/png" href="./assets/branding/toro-development.png" />
-    <link rel="apple-touch-icon" href="./assets/branding/toro-development.png" />
+    <title>Privacy Policy — Hexa Stack | Toro Play by Toro Development</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/branding/hexa-stack.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Michroma&family=Montserrat:wght@300;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Michroma&family=Montserrat:wght@300;700;800&display=swap"
       rel="stylesheet"
     />
     <style>
-      :root {
-        --bg-obsidian: #020617;
-        --bg-navy: #0f172a;
-        --bg-slate: #1e293b;
-        --border-subtle: rgba(51, 65, 85, 0.75);
-        --text-primary: #f8fafc;
-        --text-secondary: #94a3b8;
-        --text-muted: #64748b;
-        --parent-cyan: #38bdf8;
-        --parent-indigo: #818cf8;
-        --play-amber: #fbbf24;
-        --play-rose: #fb7185;
-        --interactive-indigo: #818cf8;
-        --interactive-violet: #c084fc;
-        --digital-emerald: #34d399;
-        --digital-sky: #0ea5e9;
-      }
-
       * {
         box-sizing: border-box;
       }
-
       body {
         font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-        background: radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.12), transparent 55%),
-          var(--bg-obsidian);
-        color: var(--text-primary);
+        background: radial-gradient(circle at 50% 0%, rgba(251, 113, 133, 0.09), transparent 50%),
+          #020617;
+        color: #e2e8f0;
+        line-height: 1.65;
         margin: 0;
-        padding: 0;
-        min-height: 100vh;
-        line-height: 1.5;
+        padding: 2rem 1.25rem 3.5rem;
       }
-
-      .container {
-        max-width: 1020px;
+      .wrapper {
+        max-width: 740px;
         margin: 0 auto;
-        padding: 3.5rem 1.25rem 4rem;
       }
-
-      /* Stacked Brand Typography Classes */
-      .brand-title {
-        font-family: "Michroma", sans-serif;
-        font-weight: 800;
-        letter-spacing: 0.04em;
-        text-transform: uppercase;
-        line-height: 1;
-        margin: 0;
-      }
-
-      .brand-sub {
-        font-family: "Montserrat", sans-serif;
-        font-weight: 800;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        line-height: 1.1;
-      }
-
-      .brand-endorsed {
-        font-family: "Montserrat", sans-serif;
-        font-weight: 700;
-        letter-spacing: 0.1em;
-        text-transform: uppercase;
-        line-height: 1.2;
-      }
-
-      .brand-caption {
-        font-family: "Montserrat", sans-serif;
-        font-weight: 300;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-        line-height: 1.2;
-      }
-
-      /* Parent Brand Header */
-      .hero {
-        text-align: center;
-        margin-bottom: 3.5rem;
-      }
-
-      .emblem-wrap {
-        width: 192px;
-        height: 192px;
-        margin: 0 auto 1.25rem;
-        border-radius: 24px;
-        background: var(--bg-navy);
-        border: 1px solid var(--border-subtle);
-        overflow: hidden;
+      .top-bar {
         display: flex;
         align-items: center;
-        justify-content: center;
-        box-shadow: 0 20px 40px -15px rgba(56, 189, 248, 0.28);
-      }
-
-      .emblem-wrap img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        display: block;
-      }
-
-      .hero .brand-title {
-        font-size: clamp(2.15rem, 5vw, 3.1rem);
-        color: #ffffff;
-      }
-
-      .hero .brand-sub {
-        display: block;
-        margin-top: 0.35rem;
-        font-size: clamp(1rem, 2.2vw, 1.35rem);
-        background: linear-gradient(135deg, var(--parent-cyan) 0%, var(--parent-indigo) 100%);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-      }
-
-      .hero .brand-caption {
-        display: block;
-        margin-top: 0.55rem;
-        font-size: 0.78rem;
-        color: var(--text-secondary);
-      }
-
-      .tagline {
-        color: var(--text-secondary);
-        font-size: 0.95rem;
-        max-width: 540px;
-        margin: 1rem auto 0;
-      }
-
-      /* Branches Grid */
-      .section-label {
-        font-family: "Montserrat", sans-serif;
-        font-size: 0.72rem;
-        font-weight: 700;
-        letter-spacing: 0.16em;
-        text-transform: uppercase;
-        color: var(--text-muted);
-        margin-bottom: 1rem;
-      }
-
-      .branches-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-        gap: 1.25rem;
-        margin-bottom: 3rem;
-      }
-
-      .branch-card {
-        background: var(--bg-navy);
-        border: 1px solid var(--border-subtle);
-        border-radius: 22px;
-        padding: 1.5rem;
-        display: flex;
-        flex-direction: column;
         justify-content: space-between;
-        transition: transform 0.18s ease, border-color 0.18s ease;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-bottom: 1.25rem;
       }
-
-      .branch-card:hover {
-        transform: translateY(-3px);
-      }
-
-      .branch-card.play:hover {
-        border-color: rgba(251, 191, 36, 0.55);
-      }
-
-      .branch-card.interactive:hover {
-        border-color: rgba(129, 140, 248, 0.55);
-      }
-
-      .branch-card.digital:hover {
-        border-color: rgba(52, 211, 153, 0.55);
-      }
-
-      .branch-lockup {
+      .brand-lockup {
         display: flex;
         align-items: center;
-        gap: 0.95rem;
-        margin-bottom: 1.15rem;
+        gap: 0.75rem;
+        text-decoration: none;
       }
-
-      .branch-icon {
-        width: 64px;
-        height: 64px;
-        border-radius: 16px;
-        background: var(--bg-obsidian);
-        border: 1px solid var(--border-subtle);
-        overflow: hidden;
-        flex-shrink: 0;
-      }
-
-      .branch-icon img {
-        width: 100%;
-        height: 100%;
+      .brand-lockup img {
+        width: 46px;
+        height: 46px;
+        border-radius: 12px;
+        border: 1px solid rgba(51, 65, 85, 0.8);
         object-fit: cover;
-        display: block;
       }
-
       .lockup-text {
         display: flex;
         flex-direction: column;
+        text-transform: uppercase;
+        line-height: 1;
       }
-
-      .lockup-text .brand-title {
-        font-size: 1.28rem;
+      .brand-title {
+        font-family: "Michroma", sans-serif;
+        font-size: 0.95rem;
+        font-weight: 800;
+        letter-spacing: 0.04em;
         color: #ffffff;
       }
-
-      .lockup-text .brand-sub {
-        font-size: 0.85rem;
-        margin-top: 2px;
-      }
-
-      .lockup-text .brand-endorsed {
-        font-size: 0.62rem;
-        color: #e2e8f0;
-        margin-top: 4px;
-      }
-
-      .lockup-text .brand-caption {
-        font-size: 0.6rem;
-        color: var(--text-secondary);
-        margin-top: 2px;
-      }
-
-      .play .brand-sub { color: var(--play-amber); }
-      .interactive .brand-sub { color: var(--interactive-indigo); }
-      .digital .brand-sub { color: var(--digital-emerald); }
-
-      .branch-desc {
-        color: var(--text-secondary);
-        font-size: 0.88rem;
-        margin: 0 0 1.25rem;
-      }
-
-      .pill-list {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.45rem;
-      }
-
-      .pill {
-        font-size: 0.74rem;
-        font-weight: 700;
-        padding: 0.3rem 0.65rem;
-        border-radius: 999px;
-        background: var(--bg-slate);
-        color: var(--text-primary);
-        border: 1px solid rgba(71, 85, 105, 0.5);
-      }
-
-      /* Legal & Privacy Hub */
-      .legal-panel {
-        background: var(--bg-navy);
-        border: 1px solid var(--border-subtle);
-        border-radius: 22px;
-        padding: 1.75rem;
-      }
-
-      .legal-panel h2 {
+      .brand-sub {
         font-family: "Montserrat", sans-serif;
-        font-size: 1.05rem;
+        font-size: 0.7rem;
         font-weight: 800;
-        letter-spacing: 0.02em;
-        margin: 0 0 0.35rem;
+        letter-spacing: 0.08em;
+        color: #fbbf24;
+        margin-top: 2px;
       }
-
-      .legal-panel p {
-        color: var(--text-secondary);
-        font-size: 0.88rem;
-        margin: 0 0 1.25rem;
+      .brand-endorsed {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.55rem;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        color: #cbd5e1;
+        margin-top: 3px;
       }
-
-      .policy-links {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-        gap: 0.75rem;
+      .back-link {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #94a3b8;
+        text-decoration: none;
+        padding: 0.5rem 0.9rem;
+        border-radius: 999px;
+        background: #0f172a;
+        border: 1px solid #1e293b;
+        transition: border-color 0.15s ease, color 0.15s ease;
       }
-
-      .policy-link {
+      .back-link:hover {
+        color: #ffffff;
+        border-color: #fb7185;
+      }
+      .container {
+        background-color: #0f172a;
+        border: 1px solid #1e293b;
+        border-radius: 22px;
+        padding: 2.25rem;
+      }
+      .game-header {
         display: flex;
         align-items: center;
-        justify-content: space-between;
-        padding: 0.9rem 1.1rem;
-        background: var(--bg-slate);
-        color: var(--text-primary);
+        gap: 1.15rem;
+        margin-bottom: 1.25rem;
+        padding-bottom: 1.25rem;
+        border-bottom: 1px solid #1e293b;
+      }
+      .game-icon {
+        width: 72px;
+        height: 72px;
+        border-radius: 18px;
+        border: 1px solid rgba(71, 85, 105, 0.7);
+        box-shadow: 0 12px 24px -8px rgba(251, 113, 133, 0.25);
+        object-fit: cover;
+        flex-shrink: 0;
+      }
+      .badge {
+        display: inline-block;
+        background: #1e293b;
+        color: #94a3b8;
+        font-size: 0.75rem;
+        font-weight: 600;
+        padding: 0.22rem 0.7rem;
+        border-radius: 999px;
+        margin-bottom: 0.4rem;
+      }
+      h1 {
+        color: #fb7185;
+        font-size: clamp(1.35rem, 3vw, 1.75rem);
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        line-height: 1.2;
+        margin: 0;
+      }
+      h2 {
+        color: #f8fafc;
+        font-size: 1.1rem;
+        font-weight: 700;
+        margin-top: 1.75rem;
+        border-bottom: 1px solid #1e293b;
+        padding-bottom: 0.4rem;
+      }
+      p, li {
+        color: #cbd5e1;
+        font-size: 0.95rem;
+      }
+      a {
+        color: #38bdf8;
         text-decoration: none;
-        border-radius: 14px;
-        border: 1px solid rgba(71, 85, 105, 0.45);
-        font-size: 0.88rem;
-        font-weight: 700;
-        transition: background 0.15s ease, border-color 0.15s ease;
       }
-
-      .policy-link:hover {
-        background: #273549;
-        border-color: var(--play-amber);
+      a:hover {
+        text-decoration: underline;
       }
-
-      .policy-link small {
-        display: block;
-        font-family: "Montserrat", sans-serif;
-        font-size: 0.64rem;
-        font-weight: 700;
-        color: var(--play-amber);
-        text-transform: uppercase;
-        letter-spacing: 0.12em;
-        margin-bottom: 2px;
-      }
-
-      footer {
-        margin-top: 3rem;
-        text-align: center;
-        color: var(--text-muted);
+      .doc-footer {
+        margin-top: 2rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid #1e293b;
         font-size: 0.8rem;
-      }
-
-      footer a {
-        color: var(--parent-cyan);
-        text-decoration: none;
+        color: #64748b;
+        text-align: center;
       }
     </style>
   </head>
   <body>
-    <div class="container">
-      <!-- PARENT STUDIO HEADER -->
-      <header class="hero">
-        <div class="emblem-wrap">
+    <div class="wrapper">
+      <div class="top-bar">
+        <a class="brand-lockup" href="../">
+          <img src="../assets/branding/toro-play.png" alt="Toro Play Logo" />
+          <div class="lockup-text">
+            <span class="brand-title">TORO</span>
+            <span class="brand-sub">PLAY</span>
+            <span class="brand-endorsed">BY TORO DEVELOPMENT</span>
+          </div>
+        </a>
+        <a class="back-link" href="../">&larr; Studio Hub</a>
+      </div>
+
+      <div class="container">
+        <div class="game-header">
           <img
-            src="./assets/branding/toro-development.png"
-            alt="Toro Development Logo"
+            class="game-icon"
+            src="../assets/branding/hexa-stack.svg"
+            alt="Hexa Stack App Icon"
           />
+          <div>
+            <span class="badge">Effective Date: December 1, 2026</span>
+            <h1>Privacy Policy — Hexa Stack</h1>
+          </div>
         </div>
-        <h1 class="brand-title">TORO</h1>
-        <span class="brand-sub">DEVELOPMENT</span>
-        <span class="brand-caption">INDEPENDENT SOFTWARE &amp; GAME STUDIO</span>
-        <p class="tagline">
-          Engineered to play. Built to scale. Home of Toro Play, Toro Interactive, and Toro Digital.
-        </p>
-      </header>
 
-      <!-- ENDORSED SUB-BRANDS -->
-      <div class="section-label">Divisions &amp; Endorsed Brands</div>
-      <section class="branches-grid">
-        <!-- Branch 1: Toro Play -->
-        <article class="branch-card play">
-          <div>
-            <div class="branch-lockup">
-              <div class="branch-icon">
-                <img
-                  src="./assets/branding/toro-play.png"
-                  alt="Toro Play Logo"
-                />
-              </div>
-              <div class="lockup-text">
-                <h2 class="brand-title">TORO</h2>
-                <span class="brand-sub">PLAY</span>
-                <span class="brand-endorsed">BY TORO DEVELOPMENT</span>
-                <span class="brand-caption">MOBILE &amp; CASUAL GAMES</span>
-              </div>
-            </div>
-            <p class="branch-desc">
-              Tactile fun in every tap. Accessible, juicy arcade and puzzle titles crafted for iOS &amp; Android.
-            </p>
-          </div>
-          <div class="pill-list">
-            <span class="pill">Block Blast</span>
-            <span class="pill">Color Sort</span>
-            <span class="pill">Hexa Stack</span>
-          </div>
-        </article>
-
-        <!-- Branch 2: Toro Interactive -->
-        <article class="branch-card interactive">
-          <div>
-            <div class="branch-lockup">
-              <div class="branch-icon">
-                <img
-                  src="./assets/branding/toro-interactive.png"
-                  alt="Toro Interactive Logo"
-                />
-              </div>
-              <div class="lockup-text">
-                <h2 class="brand-title">TORO</h2>
-                <span class="brand-sub">INTERACTIVE</span>
-                <span class="brand-endorsed">BY TORO DEVELOPMENT</span>
-                <span class="brand-caption">PC &amp; CORE GAMES</span>
-              </div>
-            </div>
-            <p class="branch-desc">
-              Bold worlds and sharp mechanics. Core indie 2D/3D action, strategy, and desktop gaming experiences.
-            </p>
-          </div>
-          <div class="pill-list">
-            <span class="pill">PC &amp; Desktop</span>
-            <span class="pill">Core Indie</span>
-          </div>
-        </article>
-
-        <!-- Branch 3: Toro Digital -->
-        <article class="branch-card digital">
-          <div>
-            <div class="branch-lockup">
-              <div class="branch-icon">
-                <img
-                  src="./assets/branding/toro-digital.png"
-                  alt="Toro Digital Logo"
-                />
-              </div>
-              <div class="lockup-text">
-                <h2 class="brand-title">TORO</h2>
-                <span class="brand-sub">DIGITAL</span>
-                <span class="brand-endorsed">BY TORO DEVELOPMENT</span>
-                <span class="brand-caption">WEB &amp; MOBILE APPS / SAAS</span>
-              </div>
-            </div>
-            <p class="branch-desc">
-              Practical software, crafted cleanly. Local commerce platforms, utilities, and web/mobile SaaS.
-            </p>
-          </div>
-          <div class="pill-list">
-            <span class="pill">TiendaVecina Express</span>
-            <span class="pill">Web &amp; Mobile SaaS</span>
-          </div>
-        </article>
-      </section>
-
-      <!-- PRIVACY POLICIES & STORE COMPLIANCE HUB -->
-      <section class="legal-panel">
-        <h2>Official Privacy Policies &amp; App Documentation</h2>
         <p>
-          Published under <strong>Toro Development</strong> for Google Play, Apple App Store, and AdMob verification.
+          This Privacy Policy explains how <strong>Toro Development</strong> (publishing under the
+          <strong>Toro Play</strong> division, "we", "our", or "us") handles information when you
+          play <strong>Hexa Stack</strong> ("the App") on Android and iOS devices.
         </p>
-        <div class="policy-links">
-          <a class="policy-link" href="./block-blast-mobile/">
-            <div>
-              <small>Toro Play</small>
-              Block Blast Mobile
-            </div>
-            <span>&rarr;</span>
-          </a>
-          <a class="policy-link" href="./color-tube-sort/">
-            <div>
-              <small>Toro Play</small>
-              Color Tube Sort
-            </div>
-            <span>&rarr;</span>
-          </a>
-          <a class="policy-link" href="./hexa-sort/">
-            <div>
-              <small>Toro Play</small>
-              Hexa Sort
-            </div>
-            <span>&rarr;</span>
-          </a>
-        </div>
-      </section>
 
-      <footer>
+        <h2>1. Information We Collect</h2>
         <p>
-          &copy; 2026 <strong>Toro Development</strong>. All rights reserved. &middot; Contact:
+          We do not require account registration and we do not directly collect or store your name,
+          email address, or phone number. Level progress, coins, boosters, and audio/haptic settings
+          are stored locally on your device.
+        </p>
+
+        <h2>2. Third-Party Services (Advertising &amp; In-App Purchases)</h2>
+        <p>
+          To keep the game free to play and process optional purchases, the App uses trusted third-party
+          SDKs that may collect device identifiers (such as Google Advertising ID or Apple IDFA), IP
+          address, and diagnostic/crash data:
+        </p>
+        <ul>
+          <li>
+            <strong>Google AdMob:</strong> Displays banner, interstitial, and optional rewarded video ads.
+            Learn more at
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+              Google Privacy &amp; Terms
+            </a>.
+          </li>
+          <li>
+            <strong>RevenueCat, Google Play Billing &amp; Apple In-App Purchase:</strong> Processes optional
+            in-app purchases (such as "Remove Ads", coin packs, and booster bundles) and restores
+            previous purchases. Learn more at
+            <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">
+              RevenueCat Privacy Policy
+            </a>.
+          </li>
+        </ul>
+
+        <h2>3. Opting Out of Personalized Advertising</h2>
+        <p>
+          You can reset or limit personalized advertising identifiers at any time through your device
+          settings:
+        </p>
+        <ul>
+          <li><strong>Android:</strong> Settings &rarr; Google &rarr; Ads &rarr; Reset or Delete advertising ID.</li>
+          <li><strong>iOS:</strong> Settings &rarr; Privacy &amp; Security &rarr; Tracking.</li>
+        </ul>
+
+        <h2>4. Children's Privacy</h2>
+        <p>
+          Hexa Stack is intended for a general audience and does not knowingly collect personal
+          information from children under 13.
+        </p>
+
+        <h2>5. Contact Us</h2>
+        <p>
+          If you have any questions about this Privacy Policy or your data, contact
+          <strong>Toro Development</strong> at:
           <a href="mailto:devtoro.90@gmail.com">devtoro.90@gmail.com</a>
         </p>
-      </footer>
+
+        <div class="doc-footer">
+          &copy; 2026 <strong>Toro Development</strong> &middot; Toro Play Division
+        </div>
+      </div>
     </div>
   </body>
 </html>

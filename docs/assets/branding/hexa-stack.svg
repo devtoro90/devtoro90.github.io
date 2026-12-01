@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" rx="220" fill="#0f172a"/>
+  <!-- Left Stack (Rose) -->
+  <g transform="translate(345, 560)">
+    <polygon points="0,-130 113,-65 113,65 0,130 -113,65 -113,-65" fill="#9f1239" transform="translate(0, 75)"/>
+    <polygon points="0,-130 113,-65 113,65 0,130 -113,65 -113,-65" fill="#be123c" transform="translate(0, 50)"/>
+    <polygon points="0,-130 113,-65 113,65 0,130 -113,65 -113,-65" fill="#e11d48" transform="translate(0, 25)"/>
+    <polygon points="0,-130 113,-65 113,65 0,130 -113,65 -113,-65" fill="#fb7185" stroke="#fda4af" stroke-width="6"/>
+  </g>
+  <!-- Right Stack (Emerald) -->
+  <g transform="translate(679, 560)">
+    <polygon points="0,-130 113,-65 113,65 0,130 -113,65 -113,-65" fill="#065f46" transform="translate(0, 50)"/>
+    <polygon points="0,-130 113,-65 113,65 0,130 -113,65 -113,-65" fill="#047857" transform="translate(0, 25)"/>
+    <polygon points="0,-130 113,-65 113,65 0,130 -113,65 -113,-65" fill="#34d399" stroke="#6ee7b7" stroke-width="6"/>
+  </g>
+  <!-- Top Back Stack (Amber) -->
+  <g transform="translate(512, 340)">
+    <polygon points="0,-130 113,-65 113,65 0,130 -113,65 -113,-65" fill="#92400e" transform="translate(0, 50)"/>
+    <polygon points="0,-130 113,-65 113,65 0,130 -113,65 -113,-65" fill="#b45309" transform="translate(0, 25)"/>
+    <polygon points="0,-130 113,-65 113,65 0,130 -113,65 -113,-65" fill="#fbbf24" stroke="#fde68a" stroke-width="6"/>
+  </g>
+  <!-- Front Center Tall Stack (Cyan) -->
+  <g transform="translate(512, 665)">
+    <polygon points="0,-130 113,-65 113,65 0,130 -113,65 -113,-65" fill="#075985" transform="translate(0, 100)"/>
+    <polygon points="0,-130 113,-65 113,65 0,130 -113,65 -113,-65" fill="#0369a1" transform="translate(0, 75)"/>
+    <polygon points="0,-130 113,-65 113,65 0,130 -113,65 -113,-65" fill="#0284c7" transform="translate(0, 50)"/>
+    <polygon points="0,-130 113,-65 113,65 0,130 -113,65 -113,-65" fill="#0ea5e9" transform="translate(0, 25)"/>
+    <polygon points="0,-130 113,-65 113,65 0,130 -113,65 -113,-65" fill="#22d3ee" stroke="#bae6fd" stroke-width="6"/>
+  </g>
+</svg>
